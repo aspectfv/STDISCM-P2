@@ -1,0 +1,6 @@
+lfg_sim
+lfg_sim.exe
+*.o
+*.obj
+*.exe
+.DS_Store
